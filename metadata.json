@@ -1,0 +1,5 @@
+{
+  "name": "Financial Statement Review",
+  "description": "An intelligent tool that uses Gemini to extract and categorize transactions from uploaded financial statements (PDFs or images) and outputs them into a clean, copy-paste-ready CSV format.",
+  "requestFramePermissions": []
+}
